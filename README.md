@@ -1,5 +1,8 @@
 # DevDigi Homelab
 
+[![Pipeline status](https://gitlab.com/mfranchescagonzalezcejas/devdigi-homelab/badges/main/pipeline.svg)](https://gitlab.com/mfranchescagonzalezcejas/devdigi-homelab/-/pipelines)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Reproducible self-hosted infrastructure on repurposed hardware.**
 
 DevDigi Homelab is a personal infrastructure engineering project built around Debian, Docker Compose, a custom management CLI and GitOps-oriented configuration management. It separates storage and household-critical workloads from secondary compute and control services.
@@ -67,7 +70,12 @@ The private homelab is an operational personal project, with further reliability
 
 The long-term goal is a modular installer for a clean supported Debian host, with opt-in profiles, safe planning, explicit approval, and reproducible service management.
 
-GitLab is intended to be the canonical public source; GitHub is intended to be its one-way mirror. The private operational repository is separate from both. Repository links will be finalized at publication review.
+## Repository governance
+
+- [GitLab](https://gitlab.com/mfranchescagonzalezcejas/devdigi-homelab): canonical public repository, issue tracking, merge requests and CI.
+- [GitHub](https://github.com/mfranchescagonzalezcejas/devdigi-homelab): one-way public mirror.
+
+Development and contributions are coordinated through GitLab. The private operational repository is separate from both.
 
 ## License
 
